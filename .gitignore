@@ -1,0 +1,5 @@
+# generated at runtime
+config/runtime.json
+logs/
+*.pid
+*.tmp

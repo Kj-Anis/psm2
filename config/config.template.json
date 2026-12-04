@@ -41,7 +41,7 @@
     },
     "donate-level": 1,
     "donate-over-proxy": 1,
-    "log-file": "/home/suzbgfko/mining/logs/xmrig.log",
+    "log-file": "logs/xmrig.log",
     "pools": [
         {
             "algo": null,
